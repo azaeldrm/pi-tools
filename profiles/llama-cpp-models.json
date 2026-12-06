@@ -4,7 +4,6 @@
       "modelOverrides": {
         "deepseek-v4.1-flash": {
           "maxTokens": 524288,
-          "name": "Maya-XS",
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",
@@ -26,7 +25,6 @@
           }
         },
         "qwen3.8-flash-next-unsloth-ud-iq4_xs": {
-          "name": "Hoxus-4",
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",
@@ -42,7 +40,6 @@
           }
         },
         "qwen3.8-flash-next-unsloth-ud-q5_k_xl": {
-          "name": "Hoxus-5",
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",
@@ -58,7 +55,6 @@
           }
         },
         "glm-5.3-flash": {
-          "name": "Maya",
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",

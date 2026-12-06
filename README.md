@@ -101,11 +101,12 @@ both files.
 - `gh` authenticated for the vendored GitHub PR status extension.
 - herdr for `harness-context` and the herdr-managed agent-state integration.
 
-## Model display names / llama.cpp profile
+## llama.cpp profile
 
 `profiles/llama-cpp-models.json` contains the llama.cpp `modelOverrides` used
-in the homelab-compute UI, including display names such as `Maya-XS` for
-`deepseek-v4.1-flash`. The standard `./install.sh` applies it automatically;
+on homelab-compute: output limits, reasoning and thinking levels. Models keep
+their own ids as names (`deepseek-v4.1-flash`), so Pi, its session logs and the
+tools that read them all name a model the same way. The standard `./install.sh` applies it automatically;
 the `--models` flag also applies it explicitly, and `--no-models` skips it.
 
 ```bash
